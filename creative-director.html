@@ -271,7 +271,8 @@ nav .links .nav-creative-portfolio:focus-visible {
   align-items: start;
 }
 .thinking-opening h2 { margin: 0; max-width: 16ch; }
-.thinking-book { display: flex; align-items: center; gap: 16px; margin-top: 24px; }
+.thinking-books { display: grid; gap: 16px; margin-top: 24px; }
+.thinking-book { display: flex; align-items: center; gap: 16px; margin: 0; }
 .thinking-book img { display: block; width: clamp(68px, 8vw, 106px); height: auto; }
 .thinking-book figcaption { display: grid; gap: 4px; font-size: 13px; }
 .thinking-book cite { font-size: 17px; font-weight: 700; }
@@ -591,10 +592,16 @@ nav .links .nav-creative-portfolio:focus-visible {
   <div class="thinking-opening">
     <div class="thinking-title-column">
       <h2 id="creative-thinking-title">How I Think as a Creative Director</h2>
+      <div class="thinking-books">
       <figure class="thinking-book">
         <a href="https://www.penguin.co.uk/books/411341/serious-creativity-by-edward-de-bono/9780091939700" aria-label="View Serious Creativity at Penguin"><img src="https://cdn.penguin.co.uk/dam-assets/books/9780091939700/9780091939700-jacket-medium.jpg" alt="Cover of Serious Creativity by Edward de Bono" loading="lazy" decoding="async"></a>
         <figcaption><cite>Serious Creativity</cite><span>Edward de Bono</span><a href="https://www.penguin.co.uk/books/411341/serious-creativity-by-edward-de-bono/9780091939700">Vermilion edition · Penguin ↗</a></figcaption>
       </figure>
+      <figure class="thinking-book">
+        <a href="https://www.penguin.co.uk/books/178835/lateral-thinking-by-edward-de-bono/9780241257548" aria-label="View Lateral Thinking at Penguin"><img src="https://cdn.penguin.co.uk/dam-assets/books/9780241257548/9780241257548-jacket-medium.jpg" alt="Cover of Lateral Thinking by Edward de Bono" loading="lazy" decoding="async"></a>
+        <figcaption><cite>Lateral Thinking</cite><span>Edward de Bono</span><a href="https://www.penguin.co.uk/books/178835/lateral-thinking-by-edward-de-bono/9780241257548">Penguin Life edition ↗</a></figcaption>
+      </figure>
+    </div>
     </div>
     <div class="thinking-essay">
       <p class="thinking-lead">Creativity is a discipline you can train.</p>
