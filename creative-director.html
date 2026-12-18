@@ -270,9 +270,15 @@ nav .links .nav-creative-portfolio:focus-visible {
   gap: clamp(24px, 6vw, 100px);
   align-items: start;
 }
-.thinking-opening h2 { margin: 0; max-width: 13ch; }
-.thinking-essay { max-width: 60ch; font-size: clamp(16px, 1.4vw, 19px); line-height: 1.65; }
-.thinking-essay p + p { margin-top: 16px; }
+.thinking-opening h2 { margin: 0; max-width: 16ch; }
+.thinking-book { display: flex; align-items: center; gap: 16px; margin-top: 24px; }
+.thinking-book img { display: block; width: clamp(68px, 8vw, 106px); height: auto; }
+.thinking-book figcaption { display: grid; gap: 4px; font-size: 13px; }
+.thinking-book cite { font-size: 17px; font-weight: 700; }
+.thinking-book figcaption a { width: fit-content; text-underline-offset: 3px; }
+.thinking-icon { display: block; font-size: 25px; color: #355a37; margin-bottom: 10px; line-height: 1; }
+.thinking-essay { max-width: 51ch; font-size: clamp(16px, 1.4vw, 19px); line-height: 1.65; }
+.thinking-essay p + p { margin-top: 20px; }
 .thinking-essay .thinking-lead { font-size: clamp(23px, 3vw, 42px); font-weight: 700; line-height: 1.1; letter-spacing: -.035em; }
 .thinking-process {
   display: grid;
@@ -543,18 +549,24 @@ nav .links .nav-creative-portfolio:focus-visible {
 </div></section>
 <section id="creative-thinking" aria-labelledby="creative-thinking-title">
   <div class="thinking-opening">
-    <h2 id="creative-thinking-title">How I Think as a Creative Director</h2>
+    <div class="thinking-title-column">
+      <h2 id="creative-thinking-title">How I Think as a Creative Director</h2>
+      <figure class="thinking-book">
+        <a href="https://www.penguin.co.uk/books/411341/serious-creativity-by-edward-de-bono/9780091939700" aria-label="View Serious Creativity at Penguin"><img src="https://cdn.penguin.co.uk/dam-assets/books/9780091939700/9780091939700-jacket-medium.jpg" alt="Cover of Serious Creativity by Edward de Bono" loading="lazy" decoding="async"></a>
+        <figcaption><cite>Serious Creativity</cite><span>Edward de Bono</span><a href="https://www.penguin.co.uk/books/411341/serious-creativity-by-edward-de-bono/9780091939700">Vermilion edition · Penguin ↗</a></figcaption>
+      </figure>
+    </div>
     <div class="thinking-essay">
       <p class="thinking-lead">Creativity is a discipline you can train.</p>
-      <p>Edward de Bono’s work on lateral thinking offers deliberate techniques for finding alternative paths and breaking out of familiar patterns. Creativity is also part of human development, and it can grow through method and structure.</p>
+      <p>In <cite>Serious Creativity</cite>, Edward de Bono presents lateral thinking as a set of deliberate techniques for finding alternative paths and breaking out of familiar patterns. Creativity is also part of human development, and it can grow through method and structure.</p>
       <p>The balance is fragile. A method can help an idea grow, and too much control can tame the impulse that gave rise to it.</p>
     </div>
   </div>
   <ol class="thinking-process" aria-label="My creative process">
-    <li><h3>Observe, feel, connect.</h3><p>I start by paying attention to what I see, how it makes me feel and what connections begin to emerge.</p></li>
-    <li><h3>Break open the insight.</h3><p>I rework what I’ve found or turn it on its head to see what new and unexpected directions it opens up.</p></li>
-    <li><h3>Build the concept.</h3><p>I shape a central idea strong enough to carry the whole piece of work.</p></li>
-    <li><h3>Tell the story.</h3><p>I find the best way to tell each story, down to the last comma or full stop.</p></li>
+    <li><span class="thinking-icon" aria-hidden="true">◉</span><h3>Observe, feel, connect.</h3><p>I start by paying attention to what I see, how it makes me feel and what connections begin to emerge.</p></li>
+    <li><span class="thinking-icon" aria-hidden="true">↗</span><h3>Break open the insight.</h3><p>I rework what I’ve found or turn it on its head to see what new and unexpected directions it opens up.</p></li>
+    <li><span class="thinking-icon" aria-hidden="true">◇</span><h3>Build the concept.</h3><p>I shape a central idea strong enough to carry the whole piece of work.</p></li>
+    <li><span class="thinking-icon" aria-hidden="true">✎</span><h3>Tell the story.</h3><p>I find the best way to tell each story, down to the last comma or full stop.</p></li>
   </ol>
 </section>
 <section class="career-details-light" aria-label="Professional integration"><div class="career-details-grid"><aside id="integration" class="integration-tag" aria-labelledby="integration-title"><div class="integration-card"><span class="integration-checks" aria-hidden="true">✓✓</span><div><div class="integration-country" data-en="Germany" data-de="Deutschland">Germany</div><h3 id="integration-title" data-en="Professional Integration Program in Germany" data-de="Programm zur beruflichen Integration in Deutschland">Professional Integration Program in Germany</h3><p data-en="I completed a German government integration programme through BAMF, with the opportunity to study while working in my first job in Germany. My professional integration pathway included Deutsch B2 Beruflich. Having also completed my first employment contract in Germany, I gained direct experience of the German workplace and how a German organization operates." data-de="Ich habe ein Integrationsprogramm der deutschen Bundesregierung über das BAMF abgeschlossen und konnte den Kurs parallel zu meiner ersten Beschäftigung in Deutschland besuchen. Zu meinem beruflichen Integrationsweg gehörte Deutsch B2 Beruflich. Durch meinen ersten abgeschlossenen Arbeitsvertrag in Deutschland gewann ich direkte Erfahrung mit der deutschen Arbeitswelt und den Abläufen einer deutschen Organisation.">I completed a German government integration programme through BAMF, with the opportunity to study while working in my first job in Germany. My professional integration pathway included Deutsch B2 Beruflich. Having also completed my first employment contract in Germany, I gained direct experience of the German workplace and how a German organization operates.</p></div></div></aside></div></section>
