@@ -302,6 +302,36 @@ nav .links .nav-creative-portfolio:focus-visible {
 @media (max-width: 900px) { #photographers .culture-photo-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 580px) { #photographers .culture-photo-grid { grid-template-columns: minmax(0, 1fr); } }
 </style>
+<style>
+#ai-practice { background: #e6ece2; color: #17241a; }
+.ai-editorial-opening, .ai-research { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(22px, 6vw, 88px); align-items: start; }
+.ai-editorial-opening h2 { margin: 0; }
+.ai-editorial-copy { max-width: 62ch; font-size: clamp(16px, 1.4vw, 20px); line-height: 1.65; }
+.ai-editorial-copy p + p { margin-top: 16px; }
+.ai-editorial-lead { font-size: clamp(25px, 3vw, 42px); line-height: 1.14; letter-spacing: -.035em; font-weight: 700; }
+.ai-workflow, .ai-research, .ai-editorial-tools { margin-top: clamp(34px, 5vw, 68px); }
+.ai-workflow figcaption, .ai-editorial-tools h3 { font-size: clamp(20px, 2.4vw, 34px); font-weight: 700; margin-bottom: 15px; letter-spacing: -.035em; }
+.ai-workflow ol { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px 27px; list-style: none; }
+.ai-workflow li { position: relative; border: 1px solid #718473; padding: 18px; display: grid; align-content: start; gap: 7px; }
+.ai-workflow li:nth-child(2) { background: #f5f3ee; }
+.ai-workflow li + li::before { content: '→'; position: absolute; left: -23px; top: 16px; color: #355a37; width: 17px; }
+.ai-workflow strong { font-size: 19px; }
+.ai-workflow span, .ai-editorial-tools p { font-size: 15px; line-height: 1.55; }
+.ai-research { background: #244227; color: #fff; padding: clamp(20px, 4vw, 50px); }
+.ai-research h3 { font-size: 13px; letter-spacing: .07em; text-transform: uppercase; margin-bottom: 10px; }
+.ai-research-question { font-size: clamp(22px, 2.65vw, 37px); font-weight: 700; line-height: 1.12; letter-spacing: -.035em; }
+.ai-research > p { line-height: 1.65; max-width: 59ch; }
+.ai-editorial-tools ul { list-style: none; border-top: 1px solid #718473; }
+.ai-editorial-tools li { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr) minmax(0, 2.25fr); gap: 6px 20px; align-items: baseline; padding: 14px 0; border-bottom: 1px solid #89978a; }
+.ai-editorial-tools a { font-weight: 700; text-underline-offset: 3px; }
+.ai-editorial-tools strong { font-size: 14px; }
+@media (max-width: 700px) {
+  .ai-editorial-opening, .ai-research, .ai-workflow ol { grid-template-columns: minmax(0, 1fr); }
+  .ai-workflow li + li::before { content: '↓'; top: -19px; left: 18px; }
+  .ai-editorial-tools li { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .ai-editorial-tools li p { grid-column: 1 / -1; }
+}
+</style>
 </head>
 <body>
 <dialog class="hr-invite" id="harakiri-invite" aria-labelledby="hr-invite-title" aria-describedby="hr-invite-description">
@@ -570,7 +600,44 @@ nav .links .nav-creative-portfolio:focus-visible {
   </ol>
 </section>
 <section class="career-details-light" aria-label="Professional integration"><div class="career-details-grid"><aside id="integration" class="integration-tag" aria-labelledby="integration-title"><div class="integration-card"><span class="integration-checks" aria-hidden="true">✓✓</span><div><div class="integration-country" data-en="Germany" data-de="Deutschland">Germany</div><h3 id="integration-title" data-en="Professional Integration Program in Germany" data-de="Programm zur beruflichen Integration in Deutschland">Professional Integration Program in Germany</h3><p data-en="I completed a German government integration programme through BAMF, with the opportunity to study while working in my first job in Germany. My professional integration pathway included Deutsch B2 Beruflich. Having also completed my first employment contract in Germany, I gained direct experience of the German workplace and how a German organization operates." data-de="Ich habe ein Integrationsprogramm der deutschen Bundesregierung über das BAMF abgeschlossen und konnte den Kurs parallel zu meiner ersten Beschäftigung in Deutschland besuchen. Zu meinem beruflichen Integrationsweg gehörte Deutsch B2 Beruflich. Durch meinen ersten abgeschlossenen Arbeitsvertrag in Deutschland gewann ich direkte Erfahrung mit der deutschen Arbeitswelt und den Abläufen einer deutschen Organisation.">I completed a German government integration programme through BAMF, with the opportunity to study while working in my first job in Germany. My professional integration pathway included Deutsch B2 Beruflich. Having also completed my first employment contract in Germany, I gained direct experience of the German workplace and how a German organization operates.</p></div></div></aside></div></section>
-<section class="creative-practice-section" aria-label="Creative practice and references"><div class="creative-tags"><article id="ai-practice" class="creative-tag"><details class="creative-collapse"><summary><div class="collapse-summary-copy"><div class="tag-kicker" data-en="AI · Creative practice" data-de="KI · Kreative Praxis">AI · Creative practice</div><h3 data-en="Human judgement. AI execution." data-de="Menschliches Urteil. Umsetzung mit KI.">Human judgement. AI execution.</h3></div><span class="creative-collapse-action" data-en="Explore +" data-de="Entdecken +">Explore +</span></summary><div class="creative-collapse-body"><p data-en="I have worked with ChatGPT since its early launch days and built a fluent, hands-on relationship with AI. Today, ChatGPT and Claude are part of how I develop ideas, research, design and turn creative intent into finished work." data-de="Ich arbeite seit den ersten Tagen nach der Veröffentlichung mit ChatGPT und habe mir einen sicheren, praktischen Umgang mit KI erarbeitet. Heute gehören ChatGPT und Claude zu meiner Arbeit: Ideen entwickeln, recherchieren, gestalten und kreative Absichten in fertige Ergebnisse übersetzen.">I have worked with ChatGPT since its early launch days and built a fluent, hands-on relationship with AI. Today, ChatGPT and Claude are part of how I develop ideas, research, design and turn creative intent into finished work.</p><p data-en="I approach AI as a creative director who understands automation. My judgement, taste and experience lead every decision; the tools give me a powerful new capacity to execute." data-de="Ich begegne KI als Creative Director, der Automatisierung versteht. Mein Urteilsvermögen, mein Geschmack und meine Erfahrung bestimmen jede Entscheidung; die Werkzeuge erweitern meine Fähigkeit zur Umsetzung.">I approach AI as a creative director who understands automation. My judgement, taste and experience lead every decision; the tools give me a powerful new capacity to execute.</p><p data-en="Music and images that once lived only in my head often needed other people to bring them into the world. Today, I can take a much more direct role in making them real — from visual concepts and musical ideas to designing and building this website." data-de="Musik und Bilder, die zunächst nur in meinem Kopf existierten, brauchten oft andere Menschen, um Wirklichkeit zu werden. Heute kann ich sie viel direkter selbst umsetzen – von visuellen Konzepten und musikalischen Ideen bis zur Gestaltung und Umsetzung dieser Website.">Music and images that once lived only in my head often needed other people to bring them into the world. Today, I can take a much more direct role in making them real — from visual concepts and musical ideas to designing and building this website.</p><p class="tag-statement" data-en="More autonomy to create. More responsibility for every creative decision." data-de="Mehr Freiheit beim Gestalten. Mehr Verantwortung für jede kreative Entscheidung.">More autonomy to create. More responsibility for every creative decision.</p><div class="ai-tools"><span>ChatGPT</span><span>Claude</span><span data-en="Canva AI · Design" data-de="Canva AI · Design">Canva AI · Design</span><span data-en="Perplexity · Research" data-de="Perplexity · Recherche">Perplexity · Research</span><span data-en="Make · Automation" data-de="Make · Automatisierung">Make · Automation</span><span data-en="Research · Design · Web" data-de="Recherche · Design · Web">Research · Design · Web</span></div></div></details></article></div></section>
+<section id="ai-practice" aria-labelledby="ai-practice-title">
+  <div class="ai-editorial-opening">
+    <h2 id="ai-practice-title">AI &amp; Me</h2>
+    <div class="ai-editorial-copy">
+      <p class="ai-editorial-lead">I work closely with AI, I use it constantly, and I distrust it.</p>
+      <p>I steer it, test it and push it where I want it to go. I keep the thinking in my own hands. As AI gets better, I believe the loss of our own creative faculties could become irreversible if we stop exercising them.</p>
+      <p>We have to keep writing, thinking, composing, inventing and imagining. I use AI to organise material, strengthen work already in progress and do the heavy lifting of checks and revisions. I draw the line at making it my source of ideas. Once we hand over the capacity to imagine, what will we still be chosen for?</p>
+    </div>
+  </div>
+
+  <figure class="ai-workflow">
+    <figcaption>Where AI enters my process</figcaption>
+    <ol>
+      <li><strong>I originate</strong><span>Think, write, compose, invent, imagine.</span></li>
+      <li><strong>AI assists</strong><span>Organise, amplify, check, flag issues for review.</span></li>
+      <li><strong>I decide</strong><span>Question the output, revise the work and make the final call.</span></li>
+    </ol>
+  </figure>
+
+  <aside class="ai-research" aria-labelledby="ai-research-title">
+    <div>
+      <h3 id="ai-research-title">Doctoral research proposal</h3>
+      <p class="ai-research-question">What happens to human creativity when AI moves from assisting the work to generating the ideas?</p>
+    </div>
+    <p>This question guides my proposal on the impact of artificial intelligence on human creativity. I’m preparing an application to the Institut für Kulturwissenschaft und Medienwissenschaft (Institute for Cultural Studies and Media Studies) at Humboldt-Universität zu Berlin (Humboldt University of Berlin).</p>
+  </aside>
+
+  <div class="ai-editorial-tools">
+    <h3>Five tools for creative work</h3>
+    <ul>
+      <li><a href="https://www.canva.com/magic-studio/">Canva Magic Studio ↗</a><strong>Design</strong><p>Adapt an approved visual direction into layouts, presentations and campaign formats.</p></li>
+      <li><a href="https://chatgpt.com/">ChatGPT ↗</a><strong>Writing and editing</strong><p>Organise my drafts, spot repetitions and run editorial checks while keeping my voice and argument intact.</p></li>
+      <li><a href="https://claude.ai/">Claude ↗</a><strong>Reasoning and review</strong><p>Stress-test an argument, surface inconsistencies and compare interpretations against the material I provide.</p></li>
+      <li><a href="https://lovable.dev/build/app-builder">Lovable ↗</a><strong>App prototyping</strong><p>Turn a brief, user flow and feature list into a prototype I can test and refine.</p></li>
+      <li><a href="https://www.adobe.com/learn/firefly/web/firefly-photographers-previsualize-photo-shoots">Adobe Firefly ↗</a><strong>Art direction and photography</strong><p>Previsualise lighting and composition using my references, and explore image edits within an art direction I’ve already set.</p></li>
+    </ul>
+  </div>
+</section>
 </main><footer id="contact"><h2 data-en="Ideas need a point of view." data-de="Ideen brauchen eine Haltung.">Ideas need a point of view.</h2><p data-en="Berlin, Germany · Open to Copywriter, Senior Copywriter, Creative Director and Creative Strategy opportunities. Also actively developing artist-development and music-scouting projects." data-de="Berlin, Deutschland · Offen für Positionen als Copywriter, Senior Copywriter, Creative Director und in der Kreativstrategie. Parallel entwickle ich aktiv Projekte in Künstlerentwicklung und Music Scouting.">Berlin, Germany · Open to Copywriter, Senior Copywriter, Creative Director and Creative Strategy opportunities.</p></footer><script>
 document.addEventListener('click',function(e){
   const btn=e.target.closest('.new-grunge-analysis-btn');
