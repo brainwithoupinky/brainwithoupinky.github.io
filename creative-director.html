@@ -290,6 +290,12 @@ nav .links .nav-creative-portfolio:focus-visible {
   .thinking-opening h2 { max-width: none; }
 }
 </style>
+<style>
+#photographers .culture-photo-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(18px, 3vw, 42px); }
+#photographers .culture-photo-review { font-size: 15px; line-height: 1.55; margin: 10px 0 14px; }
+@media (max-width: 900px) { #photographers .culture-photo-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 580px) { #photographers .culture-photo-grid { grid-template-columns: minmax(0, 1fr); } }
+</style>
 </head>
 <body>
 <dialog class="hr-invite" id="harakiri-invite" aria-labelledby="hr-invite-title" aria-describedby="hr-invite-description">
@@ -486,12 +492,54 @@ nav .links .nav-creative-portfolio:focus-visible {
 </article></details></div></details>
 </div>
 <div class="culture-part" id="photographers">
-<h3 class="culture-part-title" data-en="Photography" data-de="Fotografie">Photography</h3>
-<p class="culture-part-intro" data-en="A preliminary selection of photographic references to explore — documentary photography, portraiture and the visual language of everyday life." data-de="Eine vorläufige Auswahl fotografischer Referenzen — Dokumentarfotografie, Porträts und die visuelle Sprache des Alltags.">A preliminary selection of photographic references to explore — documentary photography, portraiture and the visual language of everyday life.</p>
-<div class="culture-photo-grid"><figure class="culture-photo"><a href="https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Atget,_Boulevard_de_Strasbourg_-_Getty_Museum.jpg" target="_blank" rel="noopener noreferrer" class="culture-photo-image" aria-label="View source: Eugène Atget, Hairdresser’s Shop Window, boulevard de Strasbourg"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Eug%C3%A8ne_Atget%2C_Boulevard_de_Strasbourg_-_Getty_Museum.jpg/960px-Eug%C3%A8ne_Atget%2C_Boulevard_de_Strasbourg_-_Getty_Museum.jpg" alt="Eugène Atget — Hairdresser’s Shop Window, boulevard de Strasbourg, 1912" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a><figcaption><h4>Eugène Atget</h4><p class="culture-photo-theme" data-en="The city as a document" data-de="Die Stadt als Dokument">The city as a document</p><p class="culture-photo-caption"><em>Hairdresser’s Shop Window, boulevard de Strasbourg</em> · 1912</p><a class="culture-photo-credit" href="https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Atget,_Boulevard_de_Strasbourg_-_Getty_Museum.jpg" target="_blank" rel="noopener noreferrer">J. Paul Getty Museum · Open Content / Public Domain ↗</a></figcaption></figure>
-<figure class="culture-photo"><a href="https://www.loc.gov/pictures/item/2004681697/" target="_blank" rel="noopener noreferrer" class="culture-photo-image" aria-label="View source: Dorothea Lange, Migrant Mother"><img src="https://tile.loc.gov/storage-services/service/pnp/ppmsca/50200/50236v.jpg" alt="Dorothea Lange — Migrant Mother, 1936" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a><figcaption><h4>Dorothea Lange</h4><p class="culture-photo-theme" data-en="The human story behind the image" data-de="Die menschliche Geschichte hinter dem Bild">The human story behind the image</p><p class="culture-photo-caption"><em>Migrant Mother</em> · 1936</p><a class="culture-photo-credit" href="https://www.loc.gov/pictures/item/2004681697/" target="_blank" rel="noopener noreferrer">Library of Congress · No known restrictions ↗</a></figcaption></figure>
-<figure class="culture-photo"><a href="https://commons.wikimedia.org/wiki/File:Allie_Mae_Burroughs.jpg" target="_blank" rel="noopener noreferrer" class="culture-photo-image" aria-label="View source: Walker Evans, Allie Mae Burroughs"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Allie_Mae_Burroughs.jpg/960px-Allie_Mae_Burroughs.jpg" alt="Walker Evans — Allie Mae Burroughs, 1936" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a><figcaption><h4>Walker Evans</h4><p class="culture-photo-theme" data-en="Portraiture and the everyday" data-de="Porträts und Alltag">Portraiture and the everyday</p><p class="culture-photo-caption"><em>Allie Mae Burroughs</em> · 1936</p><a class="culture-photo-credit" href="https://commons.wikimedia.org/wiki/File:Allie_Mae_Burroughs.jpg" target="_blank" rel="noopener noreferrer">Library of Congress / Wikimedia Commons · Public domain (US Govt.) ↗</a></figcaption></figure>
-<figure class="culture-photo"><a href="https://www.loc.gov/pictures/item/2016646280/" target="_blank" rel="noopener noreferrer" class="culture-photo-image" aria-label="View source: Gordon Parks, American Gothic, Washington, D.C."><img src="https://tile.loc.gov/storage-services/service/pnp/ppmsca/05800/05809r.jpg" alt="Gordon Parks — American Gothic, Washington, D.C., 1942" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a><figcaption><h4>Gordon Parks</h4><p class="culture-photo-theme" data-en="Photography as social commentary" data-de="Fotografie als gesellschaftlicher Kommentar">Photography as social commentary</p><p class="culture-photo-caption"><em>American Gothic, Washington, D.C.</em> · 1942</p><a class="culture-photo-credit" href="https://www.loc.gov/pictures/item/2016646280/" target="_blank" rel="noopener noreferrer">Library of Congress · No known restrictions ↗</a></figcaption></figure></div>
+<h3 class="culture-part-title">Photography</h3>
+<div class="culture-photo-grid">
+  <figure class="culture-photo">
+    <a class="culture-photo-image" href="https://www.erwinolaf.com/art/dance_in_close_up_2022" target="_blank" rel="noopener noreferrer"><img src="https://www.erwinolaf.com/static_live/upload/2/d/a/a/2daa404df7a9854f10aeb44da31550c4_NL.jpg" alt="Erwin Olaf · Dance in Close-Up · 2022" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a>
+    <figcaption>
+      <h4>Erwin Olaf</h4>
+      <p class="culture-photo-caption"><em>Dance in Close-Up · 2022</em></p>
+      <p class="culture-photo-review">Olaf began in photojournalism and developed a practice around carefully staged scenes. His control of lighting, gesture and setting gives his photographs the tension of a film still.</p>
+      <a class="culture-photo-credit" href="https://www.erwinolaf.com/art/dance_in_close_up_2022" target="_blank" rel="noopener noreferrer">© Erwin Olaf · Estate of Erwin Olaf ↗</a>
+    </figcaption>
+  </figure>
+  <figure class="culture-photo">
+    <a class="culture-photo-image" href="https://aleburset.com/portfolio/heinz-rethink/" target="_blank" rel="noopener noreferrer"><img src="https://aleburset.com/wp-content/uploads/2022/06/advertising547.jpg" alt="Ale Burset · Heinz · Rethink" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a>
+    <figcaption>
+      <h4>Ale Burset</h4>
+      <p class="culture-photo-caption"><em>Heinz · Rethink</em></p>
+      <p class="culture-photo-review">The Argentine photographer brings the lighting and direction of a film set to a still image. His work spans fashion and advertising, where carefully staged scenes give a campaign idea immediate visual impact.</p>
+      <a class="culture-photo-credit" href="https://aleburset.com/portfolio/heinz-rethink/" target="_blank" rel="noopener noreferrer">Photography by Ale Burset · Official portfolio ↗</a>
+    </figcaption>
+  </figure>
+  <figure class="culture-photo">
+    <a class="culture-photo-image" href="https://www.mep-fr.org/en/collections/helmut-newton/" target="_blank" rel="noopener noreferrer"><img src="https://www.mep-fr.org/wp-content/thumbnails/uploads/2022/01/1990-162-000-tt-width-550-height-821-bgcolor-ffffff-lazyload-1.jpg" alt="Helmut Newton · Andy Warhol · Paris, 1974" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a>
+    <figcaption>
+      <h4>Helmut Newton</h4>
+      <p class="culture-photo-caption"><em>Andy Warhol · Paris, 1974</em></p>
+      <p class="culture-photo-review">Newton brought provocation and theatrical staging into fashion photography. His work for magazines such as Vogue and his portraits turn pose, styling and setting into a study of glamour and power.</p>
+      <a class="culture-photo-credit" href="https://www.mep-fr.org/en/collections/helmut-newton/" target="_blank" rel="noopener noreferrer">© The Helmut Newton Estate / Maconochie Photography · MEP ↗</a>
+    </figcaption>
+  </figure>
+  <figure class="culture-photo">
+    <a class="culture-photo-image" href="https://espacesf.org/programmation/2022/472/memorabilia" target="_blank" rel="noopener noreferrer"><img src="https://espacesf.org/images/exposition/2021-2022/David_Delruelle/800/daviddelruelle_1.jpg" alt="David Delruelle · Memorabilia" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a>
+    <figcaption>
+      <h4>David Delruelle</h4>
+      <p class="culture-photo-caption"><em>Memorabilia</em></p>
+      <p class="culture-photo-review">The Brussels-based collage artist puts found photographs into unexpected relationships. In Memorabilia, he pairs images from old magazines so that a shared shape, colour or gesture creates a new, often surreal story.</p>
+      <a class="culture-photo-credit" href="https://espacesf.org/programmation/2022/472/memorabilia" target="_blank" rel="noopener noreferrer">© David Delruelle · Espaces F ↗</a>
+    </figcaption>
+  </figure>
+  <figure class="culture-photo">
+    <a class="culture-photo-image" href="https://www.tacomaartmuseum.org/exhibit/charles-petersons-nirvana/" target="_blank" rel="noopener noreferrer"><img src="https://www.tacomaartmuseum.org/wp-content/uploads/2024/07/charles-petersons-nirvana-7.jpg" alt="Charles Peterson · From Charles Peterson’s Nirvana" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a>
+    <figcaption>
+      <h4>Charles Peterson</h4>
+      <p class="culture-photo-caption"><em>From Charles Peterson’s Nirvana</em></p>
+      <p class="culture-photo-review">Peterson photographed the Seattle grunge scene from inside the room. His black-and-white images bring the crowd into the frame, giving the audience as much presence as the musicians onstage.</p>
+      <a class="culture-photo-credit" href="https://www.tacomaartmuseum.org/exhibit/charles-petersons-nirvana/" target="_blank" rel="noopener noreferrer">© Charles Peterson · Courtesy Minor Matters / Tacoma Art Museum ↗</a>
+    </figcaption>
+  </figure>
+</div>
 </div></section>
 <section id="creative-thinking" aria-labelledby="creative-thinking-title">
   <div class="thinking-opening">
