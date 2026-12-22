@@ -351,6 +351,13 @@ nav .links .nav-creative-portfolio:focus-visible {
 .cannes-lion-mark img{display:block;width:100%;height:auto;object-fit:contain;filter:invert(1);mix-blend-mode:normal}
 @media(max-width:639px){.hero-awards-lion{width:175px}.work-awards-row{gap:18px}.cannes-lion-mark{width:210px;min-height:44px}}
 </style>
+<style id="hero-awards-matching-portfolio">
+.hero-editorial .hero-text .hero-awards{display:flex;align-items:center;flex-wrap:wrap;gap:24px}
+.hero-editorial .hero-text .hero-awards .hero-awards-cta{display:inline-flex;align-items:center;justify-content:center;min-height:58px;padding:0 28px;background:#111;color:#fff;text-decoration:none;font-size:13px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;border:2px solid #111;box-sizing:border-box;white-space:nowrap}
+.hero-editorial .hero-text .hero-awards .hero-awards-cta:hover,.hero-editorial .hero-text .hero-awards .hero-awards-cta:focus-visible{background:transparent;color:#111}
+.hero-editorial .hero-text .hero-awards-lion{width:clamp(190px,27vw,280px);height:auto;flex:0 0 auto;object-fit:contain;filter:none;mix-blend-mode:normal}
+@media(max-width:639px){.hero-editorial .hero-text .hero-awards{gap:18px}.hero-editorial .hero-text .hero-awards .hero-awards-cta{min-height:54px;padding:0 20px;font-size:11px}.hero-editorial .hero-text .hero-awards-lion{width:210px}}
+</style>
 </head>
 <body>
 <dialog class="hr-invite" id="harakiri-invite" aria-labelledby="hr-invite-title" aria-describedby="hr-invite-description">
@@ -384,8 +391,8 @@ nav .links .nav-creative-portfolio:focus-visible {
 <p class="biography-final" data-en="This is my story. This is who I am." data-de="Das ist meine Geschichte. Das bin ich.">This is my story. This is who I am.</p></div>
       </details>
       <div class="hero-awards">
+        <a class="hero-awards-cta" href="awards.html" data-en="View awards →" data-de="Auszeichnungen ansehen →">View awards →</a>
         <img class="hero-awards-lion" src="assets/cannes-lions-mark.svg" width="211" height="22" alt="Cannes Lions — Shortlist" decoding="async">
-      <a href="awards.html" data-en="View awards ↗" data-de="Auszeichnungen ansehen ↗">View awards ↗</a>
       </div>
     </div>
     <div class="hero-photo">
