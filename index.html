@@ -370,6 +370,25 @@ nav .links .nav-creative-portfolio:focus-visible {
 #ai-practice .ai-research>p:not(.ai-research-question){margin:0;font-size:clamp(15px,1.4vw,19px);line-height:1.6;overflow-wrap:anywhere}
 @media(max-width:850px){#ai-practice .ai-editorial-opening{grid-template-columns:1fr;gap:30px}}
 </style>
+<style id="integration-horizontal-closing">
+.career-details-light{padding-top:48px;padding-bottom:48px}
+.career-details-light .career-details-grid{display:block}
+.career-details-light .integration-card{display:grid;grid-template-columns:minmax(0, .9fr) minmax(0,1.1fr);align-items:center;gap:clamp(24px,4vw,60px);padding:clamp(26px,3.8vw,52px);height:auto;border-radius:12px}
+.career-details-light .integration-heading{display:flex;align-items:center;gap:20px;min-width:0}
+.career-details-light .integration-checks{flex:0 0 64px;height:64px;font-size:30px}
+.career-details-light .integration-country{margin-bottom:10px;font-weight:700}
+.career-details-light .integration-tag h3{margin:0;font-size:clamp(24px,2.7vw,36px);line-height:1.13}
+.career-details-light .integration-copy{min-width:0;border-left:1px solid #a9c5a1;padding-left:clamp(24px,3vw,44px)}
+.career-details-light .integration-tag p{margin:0;max-width:none;font-size:clamp(15px,1.3vw,18px);line-height:1.65}
+@media(max-width:800px){
+.career-details-light{padding-top:32px;padding-bottom:32px}
+.career-details-light .integration-card{grid-template-columns:1fr;gap:24px;padding:26px}
+.career-details-light .integration-heading{gap:16px}
+.career-details-light .integration-checks{flex-basis:48px;height:48px;font-size:24px}
+.career-details-light .integration-copy{border-left:0;border-top:1px solid #a9c5a1;padding:20px 0 0}
+}
+@media(max-width:400px){.career-details-light .integration-card{padding:20px}.career-details-light .integration-tag h3{font-size:23px}}
+</style>
 </head>
 <body>
 <dialog class="hr-invite" id="harakiri-invite" aria-labelledby="hr-invite-title" aria-describedby="hr-invite-description">
@@ -663,7 +682,7 @@ nav .links .nav-creative-portfolio:focus-visible {
     <li><span class="thinking-icon" aria-hidden="true">✎</span><h3>Tell the story.</h3><p>I find the best way to tell each story, down to the last comma or full stop.</p></li>
   </ol>
 </section>
-<section class="career-details-light" aria-label="Professional integration"><div class="career-details-grid"><aside id="integration" class="integration-tag" aria-labelledby="integration-title"><div class="integration-card"><span class="integration-checks" aria-hidden="true">✓✓</span><div><div class="integration-country" data-en="Germany" data-de="Deutschland">Germany</div><h3 id="integration-title" data-en="Professional Integration Program in Germany" data-de="Programm zur beruflichen Integration in Deutschland">Professional Integration Program in Germany</h3><p><span data-en="I completed Germany’s integration programme, which included German language training up to B1 level and the " data-de="Ich habe den Integrationskurs in Deutschland abgeschlossen, der Deutschunterricht bis zum Niveau B1 und die Prüfung ">I completed Germany’s integration programme, which included German language training up to B1 level and the </span><em>Leben in Deutschland</em><span data-en=" exam. I also received career and education guidance through " data-de=" umfasste. Zusätzlich erhielt ich eine Berufs- und Bildungsberatung durch "> exam. I also received career and education guidance through </span><strong>Beratung, Bildung und Beruf Berlin (GesBiT)</strong><span data-en=". Both were part of my preparation for entering the German job market." data-de=". Beides war Teil meiner Vorbereitung auf den Einstieg in den deutschen Arbeitsmarkt.">. Both were part of my preparation for entering the German job market.</span></p></div></div></aside></div></section>
+<section class="career-details-light" aria-label="Professional integration"><div class="career-details-grid"><aside id="integration" class="integration-tag" aria-labelledby="integration-title"><div class="integration-card"><div class="integration-heading"><span class="integration-checks" aria-hidden="true">✓✓</span><div><div class="integration-country" data-en="Germany" data-de="Deutschland">Germany</div><h3 id="integration-title" data-en="Professional Integration Program in Germany" data-de="Programm zur beruflichen Integration in Deutschland">Professional Integration Program in Germany</h3></div></div><div class="integration-copy"><p><span data-en="I completed Germany’s integration programme, which included German language training up to B1 level and the " data-de="Ich habe den Integrationskurs in Deutschland abgeschlossen, der Deutschunterricht bis zum Niveau B1 und die Prüfung ">I completed Germany’s integration programme, which included German language training up to B1 level and the </span><em>Leben in Deutschland</em><span data-en=" exam. I also received career and education guidance through " data-de=" umfasste. Zusätzlich erhielt ich eine Berufs- und Bildungsberatung durch "> exam. I also received career and education guidance through </span><strong>Beratung, Bildung und Beruf Berlin (GesBiT)</strong><span data-en=". Both were part of my preparation for entering the German job market." data-de=". Beides war Teil meiner Vorbereitung auf den Einstieg in den deutschen Arbeitsmarkt.">. Both were part of my preparation for entering the German job market.</span></p></div></div></aside></div></section>
 
 </main><footer id="contact"><h2 data-en="Ideas need a point of view." data-de="Ideen brauchen eine Haltung.">Ideas need a point of view.</h2><p data-en="Berlin, Germany · Open to Copywriter, Senior Copywriter, Creative Director and Creative Strategy opportunities. Also actively developing artist-development and music-scouting projects." data-de="Berlin, Deutschland · Offen für Positionen als Copywriter, Senior Copywriter, Creative Director und in der Kreativstrategie. Parallel entwickle ich aktiv Projekte in Künstlerentwicklung und Music Scouting.">Berlin, Germany · Open to Copywriter, Senior Copywriter, Creative Director and Creative Strategy opportunities.</p></footer><script>
 document.addEventListener('click',function(e){
