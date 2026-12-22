@@ -358,6 +358,18 @@ nav .links .nav-creative-portfolio:focus-visible {
 .hero-editorial .hero-text .hero-awards-lion{width:clamp(190px,27vw,280px);height:auto;flex:0 0 auto;object-fit:contain;filter:none;mix-blend-mode:normal}
 @media(max-width:639px){.hero-editorial .hero-text .hero-awards{gap:18px}.hero-editorial .hero-text .hero-awards .hero-awards-cta{min-height:54px;padding:0 20px;font-size:11px}.hero-editorial .hero-text .hero-awards-lion{width:210px}}
 </style>
+<style id="ai-phd-opening-layout">
+#ai-practice .ai-editorial-opening{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,5vw,76px);align-items:start}
+#ai-practice .ai-editorial-intro{min-width:0}
+#ai-practice .ai-editorial-intro .ai-editorial-copy{margin-top:clamp(24px,4vw,48px)}
+#ai-practice .ai-research{display:flex;flex-direction:column;gap:18px;margin:0;padding:clamp(24px,3.8vw,48px);min-width:0;align-items:flex-start}
+#ai-practice .ai-research-header{display:flex;align-items:center;gap:18px}
+#ai-practice .ai-research-icon{width:clamp(48px,5vw,72px);height:auto;flex:0 0 auto;color:#d4e5c9}
+#ai-practice .ai-research h3{margin:0;font-size:clamp(15px,1.6vw,22px);line-height:1.2;font-weight:800;letter-spacing:.055em;text-transform:uppercase}
+#ai-practice .ai-research-question{margin:0;line-height:1.14;font-size:clamp(24px,2.7vw,39px);font-weight:800}
+#ai-practice .ai-research>p:not(.ai-research-question){margin:0;font-size:clamp(15px,1.4vw,19px);line-height:1.6;overflow-wrap:anywhere}
+@media(max-width:850px){#ai-practice .ai-editorial-opening{grid-template-columns:1fr;gap:30px}}
+</style>
 </head>
 <body>
 <dialog class="hr-invite" id="harakiri-invite" aria-labelledby="hr-invite-title" aria-describedby="hr-invite-description">
@@ -444,14 +456,17 @@ nav .links .nav-creative-portfolio:focus-visible {
 </section>
 <section id="education" class="education-section" aria-labelledby="education-title"><div class="education-head"><div><div class="education-kicker" data-en="Education · Selected" data-de="Ausbildung · Auswahl">Education · Selected</div><h2 id="education-title" data-en="Education &amp; Training" data-de="Ausbildung &amp; Weiterbildung">Education &amp; Training</h2></div><p data-en="My academic journey and hands-on training have shaped me into a multidisciplinary communications professional with a broad background in journalism, creativity, strategic communication and business development." data-de="Mein akademischer Werdegang und meine praxisorientierte Weiterbildung haben mich zu einem vielseitigen Kommunikationsprofi mit fundiertem Hintergrund in Journalismus, Kreativität, strategischer Kommunikation und Geschäftsentwicklung gemacht.">My academic journey and hands-on training have shaped me into a multidisciplinary communications professional with a broad background in journalism, creativity, strategic communication and business development.</p></div><div class="education-grid"><article class="education-item education-current"><div class="education-year" data-en="2026 · Application in progress" data-de="2026 · Bewerbungsverfahren läuft">2026 · Application in progress</div><h3>Humboldt-Universität zu Berlin</h3><p class="education-degree" data-en="Doctoral research proposal — application in progress" data-de="Promotionsvorhaben — Bewerbungsverfahren läuft">Doctoral research proposal — application in progress</p><p class="education-topic" data-en="Currently developing a doctoral research proposal on the impact of artificial intelligence on human creativity." data-de="Derzeit entwickle ich ein Promotionsvorhaben über den Einfluss künstlicher Intelligenz auf die menschliche Kreativität.">Currently developing a doctoral research proposal on the impact of artificial intelligence on human creativity.</p></article><article class="education-item"><div class="education-year">2000–2006</div><h3 data-en="Degree in Journalism" data-de="Hochschulabschluss in Journalismus">Degree in Journalism</h3><p class="education-degree">Universidad Bicentenaria de Aragua · Venezuela</p><span class="education-status" data-en="Specialization in Crisis Journalism" data-de="Spezialisierung in Krisenjournalismus">Specialization in Crisis Journalism</span></article><article class="education-item"><div class="education-year">2015</div><h3>Brother Ad School</h3><p class="education-degree" data-en="Professional Program in Creative Advertising &amp; Art Direction · Argentina" data-de="Berufsprogramm Kreativwerbung &amp; Art Direction · Argentinien">Professional Program in Creative Advertising &amp; Art Direction · Argentina</p></article></div><a class="education-more" href="creative-education.html" data-en="View my full education →" data-de="Meine gesamte Ausbildung ansehen →">View my full education →</a></section>
 <section id="ai-practice" aria-labelledby="ai-practice-title">
-  <div class="ai-editorial-opening">
+  <div class="ai-editorial-opening"><div class="ai-editorial-intro">
     <h2 id="ai-practice-title">AI &amp; Me</h2>
     <div class="ai-editorial-copy">
       <p class="ai-editorial-lead">I work closely with AI, I use it constantly, and I distrust it.</p>
       <p>I steer it, test it and push it where I want it to go. I keep the thinking in my own hands. As AI gets better, I believe the loss of our own creative faculties could become irreversible if we stop exercising them.</p>
       <p>We have to keep writing, thinking, composing, inventing and imagining. I use AI to organise material, strengthen work already in progress and do the heavy lifting of checks and revisions. I draw the line at making it my source of ideas. Once we hand over the capacity to imagine, what will we still be chosen for?</p>
-    </div>
-  </div>
+    </div></div><aside class="ai-research" aria-labelledby="ai-research-title">
+  <div class="ai-research-header"><svg class="ai-research-icon" aria-hidden="true" focusable="false" width="72" height="72" viewBox="0 0 72 72" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M36 17c-4-7-15-6-18 2-7 0-11 7-8 13-6 5-5 15 3 19 0 8 12 12 18 5 3 2 5-1 5-5V17Z"/><path d="M18 19c-1 5 3 9 8 9M10 32c5-2 10 1 11 5m-8 14c5-5 13-4 16 1m-3-24c-3 3-3 7 0 10"/><path d="M36 21h10l5-6h7M36 32h20l5 5M36 44h11l5 7h8M36 54h8l5 7"/><circle cx="61" cy="15" r="3"/><circle cx="63" cy="39" r="3"/><circle cx="63" cy="51" r="3"/><circle cx="51" cy="63" r="3"/></g></svg><h3 id="ai-research-title"><strong>PhD research proposal</strong></h3></div>
+  <p class="ai-research-question"><strong>The Impact of AI Use on the Development of Human Creativity</strong></p>
+  <p>I’m developing this <strong>doctoral thesis proposal (PhD)</strong> as part of my application to the Institut für Kulturwissenschaft und Medienwissenschaft (Institute for Cultural Studies and Media Studies) at Humboldt-Universität zu Berlin (Humboldt University of Berlin).</p>
+</aside></div>
 
   <figure class="ai-workflow">
     <figcaption>Where AI enters my process</figcaption>
@@ -462,13 +477,7 @@ nav .links .nav-creative-portfolio:focus-visible {
     </ol>
   </figure>
 
-  <aside class="ai-research" aria-labelledby="ai-research-title">
-    <div>
-      <h3 id="ai-research-title">Doctoral research proposal</h3>
-      <p class="ai-research-question">The Impact of AI Use on the Development of Human Creativity</p>
-    </div>
-    <p>I’m developing this research proposal as part of my application to the Institut für Kulturwissenschaft und Medienwissenschaft (Institute for Cultural Studies and Media Studies) at Humboldt-Universität zu Berlin (Humboldt University of Berlin).</p>
-  </aside>
+  
 
   <div class="ai-editorial-tools">
     <h3>Five tools for creative work</h3>
