@@ -248,16 +248,31 @@ html[lang="de"] .techno-current-card::after{content:"WARUM AUF MEINEM RADAR · I
 }
 </style>
 <style>
+nav .nav-right {
+  min-width: 0;
+}
+nav .links {
+  align-items: center;
+  flex-wrap: wrap;
+  column-gap: 24px;
+  row-gap: 12px;
+}
+nav .links a {
+  display: inline-flex;
+  align-items: center;
+  padding: 0;
+  line-height: 1.4;
+  white-space: nowrap;
+}
 nav .links .nav-creative-portfolio {
-  background: #355a37;
-  border-radius: 3px;
-  color: #fff;
+  color: #355a37;
   font-weight: 700;
-  padding: 8px 12px;
 }
 nav .links .nav-creative-portfolio:hover,
 nav .links .nav-creative-portfolio:focus-visible {
-  background: #244227;
+  color: #244227;
+  text-decoration: underline;
+  text-underline-offset: 4px;
   opacity: 1;
 }
 </style>
