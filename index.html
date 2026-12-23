@@ -405,7 +405,188 @@ nav .links .nav-creative-portfolio:focus-visible {
 @media(max-width:400px){.career-details-light .integration-card{padding:20px}.career-details-light .integration-tag h3{font-size:23px}}
 </style>
 <style id="culture-influence-panels">#cultural-references .culture-influence-panel{margin:0;padding:0;border-bottom:1px solid #aaa}#cultural-references .culture-influence-panel>summary{list-style:none;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) 32px;align-items:center;gap:18px;padding:24px 0;cursor:pointer}#cultural-references .culture-influence-panel>summary::-webkit-details-marker{display:none}#cultural-references .culture-influence-panel>summary:after{content:"+";font-size:28px;color:#425b3e;text-align:right}#cultural-references .culture-influence-panel[open]>summary:after{content:"−"}#cultural-references .culture-panel-title{font-size:clamp(23px,3vw,38px);font-weight:700;letter-spacing:-.7px}#cultural-references .culture-panel-description{font-size:14px;color:#555}#cultural-references .culture-influence-content{padding:10px 0 32px}#cultural-references .culture-influence-panel>summary:focus-visible{outline:2px solid #425b3e;outline-offset:3px}@media(max-width:600px){#cultural-references .culture-influence-panel>summary{grid-template-columns:1fr 30px;gap:6px}#cultural-references .culture-panel-description{grid-column:1;grid-row:2}#cultural-references .culture-influence-panel>summary:after{grid-column:2;grid-row:1/3}}</style>
-<style id="portfolio-language-style">.portfolio-nav-start{display:flex;align-items:center;gap:18px;flex-shrink:0;min-width:0}.portfolio-language{display:inline-flex!important;align-items:center;gap:5px;flex-shrink:0;white-space:nowrap;margin:0!important;line-height:1}.portfolio-language button{border:1px solid transparent!important;display:inline-flex!important;align-items:center;gap:5px;padding:5px 6px!important;background:transparent;color:inherit;font:inherit;font-size:11px;line-height:1.2;cursor:pointer;opacity:.72;border-radius:4px;text-decoration:none!important}.portfolio-language button:hover{opacity:1}.portfolio-language button.active{opacity:1;font-weight:700;border-color:currentColor!important}.portfolio-language button:focus-visible{outline:2px solid currentColor;outline-offset:3px}.portfolio-flag{display:inline-block;width:25px;height:15px;flex-shrink:0;box-shadow:0 0 0 1px rgba(0,0,0,.15);border-radius:1px}.portfolio-flag.flag-de{background:linear-gradient(to bottom,#000 0 33.333%,#dd0000 33.333% 66.667%,#ffce00 66.667% 100%)}.portfolio-flag.flag-en{background:linear-gradient(to bottom,transparent 39%,#c8102e 39% 61%,transparent 61%),linear-gradient(to right,transparent 43%,#c8102e 43% 57%,transparent 57%),linear-gradient(to bottom,transparent 31%,#fff 31% 69%,transparent 69%),linear-gradient(to right,transparent 38%,#fff 38% 62%,transparent 62%),linear-gradient(31deg,transparent 46%,#c8102e 46% 52%,transparent 52%),linear-gradient(-31deg,transparent 48%,#c8102e 48% 54%,transparent 54%),linear-gradient(31deg,transparent 41%,#fff 41% 59%,transparent 59%),linear-gradient(-31deg,transparent 41%,#fff 41% 59%,transparent 59%),#012169}.portfolio-language-code{font-size:11px;font-weight:inherit;opacity:1!important}nav{flex-wrap:wrap;row-gap:12px}@media(max-width:800px){.portfolio-nav-start{gap:12px}.portfolio-language{gap:3px}.portfolio-language button{padding:4px 5px!important}.portfolio-flag{width:24px;height:15px}}@media(max-width:480px){.portfolio-nav-start{gap:10px;flex-shrink:1}.portfolio-language-code{display:none}.portfolio-nav-start .wordmark{font-size:11px}.portfolio-nav-start .logo{font-size:13px}}</style></head>
+<style id="portfolio-language-style">.portfolio-nav-start{display:flex;align-items:center;gap:18px;flex-shrink:0;min-width:0}.portfolio-language{display:inline-flex!important;align-items:center;gap:5px;flex-shrink:0;white-space:nowrap;margin:0!important;line-height:1}.portfolio-language button{border:1px solid transparent!important;display:inline-flex!important;align-items:center;gap:5px;padding:5px 6px!important;background:transparent;color:inherit;font:inherit;font-size:11px;line-height:1.2;cursor:pointer;opacity:.72;border-radius:4px;text-decoration:none!important}.portfolio-language button:hover{opacity:1}.portfolio-language button.active{opacity:1;font-weight:700;border-color:currentColor!important}.portfolio-language button:focus-visible{outline:2px solid currentColor;outline-offset:3px}.portfolio-flag{display:inline-block;width:25px;height:15px;flex-shrink:0;box-shadow:0 0 0 1px rgba(0,0,0,.15);border-radius:1px}.portfolio-flag.flag-de{background:linear-gradient(to bottom,#000 0 33.333%,#dd0000 33.333% 66.667%,#ffce00 66.667% 100%)}.portfolio-flag.flag-en{background:linear-gradient(to bottom,transparent 39%,#c8102e 39% 61%,transparent 61%),linear-gradient(to right,transparent 43%,#c8102e 43% 57%,transparent 57%),linear-gradient(to bottom,transparent 31%,#fff 31% 69%,transparent 69%),linear-gradient(to right,transparent 38%,#fff 38% 62%,transparent 62%),linear-gradient(31deg,transparent 46%,#c8102e 46% 52%,transparent 52%),linear-gradient(-31deg,transparent 48%,#c8102e 48% 54%,transparent 54%),linear-gradient(31deg,transparent 41%,#fff 41% 59%,transparent 59%),linear-gradient(-31deg,transparent 41%,#fff 41% 59%,transparent 59%),#012169}.portfolio-language-code{font-size:11px;font-weight:inherit;opacity:1!important}nav{flex-wrap:wrap;row-gap:12px}@media(max-width:800px){.portfolio-nav-start{gap:12px}.portfolio-language{gap:3px}.portfolio-language button{padding:4px 5px!important}.portfolio-flag{width:24px;height:15px}}@media(max-width:480px){.portfolio-nav-start{gap:10px;flex-shrink:1}.portfolio-language-code{display:none}.portfolio-nav-start .wordmark{font-size:11px}.portfolio-nav-start .logo{font-size:13px}}</style><style id="portfolio-editorial-cards">
+#work .career-paths-editorial {
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  align-items: stretch;
+}
+#work .career-path-editorial {
+  padding: clamp(16px,2vw,28px);
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  min-width: 0;
+  min-height: 0;
+  height: auto;
+  background: transparent;
+  transition: background .2s ease;
+}
+#work .career-path-editorial:hover,
+#work .career-path-editorial:focus-visible {
+  background: #1c1c1c;
+  color: #f5f3ee;
+  opacity: 1;
+}
+#work .career-path-editorial:focus-visible {
+  outline: 2px solid #9fc398;
+  outline-offset: -2px;
+}
+#work .career-path-photo {
+  aspect-ratio: 3 / 2;
+  width: 100%;
+  overflow: hidden;
+  background: #272727;
+}
+#work .career-path-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  filter: grayscale(1) contrast(1.05);
+  transition: transform .35s ease;
+}
+#work .career-path-editorial:first-child .career-path-photo img {object-position: center 46%}
+#work .career-path-editorial:hover .career-path-photo img,
+#work .career-path-editorial:focus-visible .career-path-photo img {transform: scale(1.025)}
+#work .career-path-editorial h3 {
+  flex: 0 0 auto;
+  min-height: 0;
+  font-size: clamp(26px,2.7vw,42px);
+  line-height: 1.05;
+  letter-spacing: -.045em;
+  margin: clamp(20px,2.4vw,32px) 0 28px;
+  overflow-wrap: anywhere;
+}
+#work .career-path-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-top: auto;
+  border-top: 1px solid #414141;
+  padding-top: 16px;
+}
+#work .career-path-editorial .career-path-period {
+  position: static;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  color: #c5c5c0;
+  opacity: 1;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+#work .career-path-editorial .career-path-arrow {
+  position: static;
+  color: #f5f3ee;
+  font-size: 26px;
+  line-height: 1;
+  transition: color .2s ease, transform .2s ease;
+}
+#work .career-path-editorial:hover .career-path-arrow,
+#work .career-path-editorial:focus-visible .career-path-arrow {
+  transform: translateX(3px);
+  color: #9fc398;
+}
+@media (max-width: 800px) {
+  #work .career-paths-editorial {grid-template-columns: minmax(0,1fr)}
+  #work .career-path-editorial {height: auto; padding: 24px 0; min-height: 0}
+  #work .career-path-editorial h3 {font-size: clamp(30px,5.5vw,42px); margin: 22px 0 24px}
+}
+@media (prefers-reduced-motion: reduce) {
+  #work .career-path-photo img, #work .career-path-editorial .career-path-arrow {transition: none}
+}
+</style><style id="hero-editorial-type-composition">
+#profile.hero-editorial {row-gap:clamp(24px,3vw,40px)}
+#profile.hero-editorial > .hero-disciplines {
+  grid-column:1 / -1;
+  grid-row:1;
+  color:#355a37;
+  font-weight:700;
+  font-size:clamp(13px,1.3vw,17px);
+  line-height:1.35;
+  white-space:nowrap;
+  margin:0;
+  letter-spacing:-.01em;
+}
+#profile.hero-editorial > .hero-text {
+  grid-column:1;
+  grid-row:2;
+  container-type:inline-size;
+  min-width:0;
+}
+#profile.hero-editorial > .hero-photo {grid-column:2;grid-row:2}
+#profile.hero-editorial .hero-statement-typeset {
+  display:block;
+  margin:0 0 30px;
+  max-width:none;
+  font-size:clamp(18px,4.5cqw,26px);
+  font-weight:400;
+  line-height:1.35;
+  letter-spacing:-.018em;
+}
+#profile .hero-statement-typeset .hero-keyword {
+  display:block;
+  font-family:Arial,Helvetica,sans-serif;
+  font-weight:900;
+  letter-spacing:-.06em;
+  line-height:.97;
+}
+#profile .hero-statement-typeset .hero-keyword-first {
+  font-size:clamp(45px,15cqw,90px);
+  margin:0 0 .11em;
+}
+#profile .hero-statement-typeset .hero-keyword-line {
+  display:flex;
+  align-items:baseline;
+  flex-wrap:nowrap;
+  gap:.28em;
+  margin:0 0 20px;
+}
+#profile .hero-statement-typeset .hero-connector {
+  flex:0 0 auto;
+  font-weight:500;
+  font-size:clamp(19px,5.1cqw,32px);
+  letter-spacing:-.035em;
+}
+#profile .hero-statement-typeset .hero-keyword-second {
+  font-size:clamp(34px,10.6cqw,68px);
+  min-width:0;
+}
+#profile .hero-statement-typeset .hero-statement-context {
+  display:block;
+  font-size:clamp(17px,4.1cqw,24px);
+  margin-bottom:5px;
+}
+#profile .hero-statement-typeset .hero-statement-themes {
+  display:block;
+  font-size:clamp(25px,6.6cqw,40px);
+  line-height:1.1;
+  font-weight:800;
+  letter-spacing:-.04em;
+  margin:0 0 12px;
+  text-wrap:pretty;
+}
+#profile .hero-statement-typeset .hero-statement-ending {
+  display:block;
+  max-width:32ch;
+  font-size:clamp(19px,4.4cqw,26px);
+  line-height:1.3;
+}
+@media (max-width:800px) {
+  #profile.hero-editorial > .hero-disciplines {
+    font-size:clamp(9px,2.48vw,15px);
+    letter-spacing:-.025em;
+    grid-column:1;
+  }
+  #profile.hero-editorial > .hero-photo {grid-row:2;grid-column:1}
+  #profile.hero-editorial > .hero-text {grid-row:3;grid-column:1}
+  #profile .hero-statement-typeset .hero-keyword-first {font-size:clamp(43px,15cqw,80px)}
+  #profile .hero-statement-typeset .hero-keyword-second {font-size:clamp(30px,10.6cqw,62px)}
+}
+</style></head>
 <body>
 <dialog class="hr-invite" id="harakiri-invite" aria-labelledby="hr-invite-title" aria-describedby="hr-invite-description">
 <button class="hr-invite-close" type="button" aria-label="Schließen" data-aria-en="Close" data-aria-de="Schließen" autofocus>×</button>
@@ -425,9 +606,16 @@ nav .links .nav-creative-portfolio:focus-visible {
 <nav><div class="portfolio-nav-start"><div class="lang-switch portfolio-language" role="group" aria-label="Sprache / Language"><button type="button" class="active" data-lang="de" aria-pressed="true" aria-label="Deutsch" title="Deutsch"><span class="portfolio-flag flag-de" aria-hidden="true"></span><span class="portfolio-language-code" aria-hidden="true">DE</span></button><button type="button" data-lang="en" aria-pressed="false" aria-label="English" title="English"><span class="portfolio-flag flag-en" aria-hidden="true"></span><span class="portfolio-language-code" aria-hidden="true">EN</span></button></div><div class="logo">ALEJANDRO</div></div><div class="nav-right"><div class="links"><a href="#profile" data-en="Profile" data-de="Profil">Profil</a><a href="#work" class="nav-creative-portfolio" data-en="Creative Portfolio" data-de="Kreativportfolio">Kreativportfolio</a><a href="#education" data-en="Education" data-de="Bildung">Bildung</a><a href="#ai-practice" data-en="AI &amp; Me" data-de="KI &amp; Ich">KI &amp; Ich</a><a href="#cultural-references" data-en="Music &amp; Photography" data-de="Musik &amp; Fotografie">Musik &amp; Fotografie</a><a href="#contact" data-en="Contact" data-de="Kontakt">Kontakt</a></div></div></nav>
 <main>
 <section id="profile" class="hero hero-editorial">
+    <p class="hero-disciplines" data-en="Creative Leadership · Communication Strategy · Business Development" data-de="Kreative Führung · Kommunikationsstrategie · Geschäftsentwicklung">Kreative Führung · Kommunikationsstrategie · Geschäftsentwicklung</p>
     <div class="hero-text">
-      <p class="hero-disciplines" data-en="Creative Leadership · Communication Strategy · Business Development" data-de="Kreative Führung · Kommunikationsstrategie · Geschäftsentwicklung">Kreative Führung · Kommunikationsstrategie · Geschäftsentwicklung</p>
-      <p class="hero-statement" data-en="Creativity and communication, understood as forms of social, cultural, and commercial expression, are at the core of my professional and academic journey." data-de="Kreativität und Kommunikation, verstanden als soziale, kulturelle und kommerzielle Ausdrucksformen, stehen im Mittelpunkt meines beruflichen und akademischen Werdegangs.">Kreativität und Kommunikation, verstanden als soziale, kulturelle und kommerzielle Ausdrucksformen, stehen im Mittelpunkt meines beruflichen und akademischen Werdegangs.</p>
+      
+      <p class="hero-statement hero-statement-typeset">
+        <strong class="hero-keyword hero-keyword-first" data-en="Creativity" data-de="Kreativität">Kreativität</strong>
+        <span class="hero-keyword-line"><span class="hero-connector" data-en="and" data-de="und">und</span> <strong class="hero-keyword hero-keyword-second" data-en="communication," data-de="Kommunikation,">Kommunikation,</strong></span>
+        <span class="hero-statement-context" data-en="understood as forms of" data-de="verstanden als">verstanden als</span>
+        <strong class="hero-statement-themes" data-en="social, cultural, and commercial expression," data-de="soziale, kulturelle und kommerzielle Ausdrucksformen,">soziale, kulturelle und kommerzielle Ausdrucksformen,</strong>
+        <span class="hero-statement-ending" data-en="are at the core of my professional and academic journey." data-de="stehen im Mittelpunkt meines beruflichen und akademischen Werdegangs.">stehen im Mittelpunkt meines beruflichen und akademischen Werdegangs.</span>
+      </p>
       <p class="hero-biography-lead" data-en="I am a journalist specializing in Communication and Development. My academic background…" data-de="Ich bin Journalist mit Schwerpunkt Kommunikation und Entwicklung. Mein akademischer Hintergrund …">Ich bin Journalist mit Schwerpunkt Kommunikation und Entwicklung. Mein akademischer Hintergrund …</p>
       <details class="hero-more biography-details">
         <summary><span class="bio-open" data-en="Read more about me" data-de="Mehr über mich erfahren">Mehr über mich erfahren</span><span class="bio-close" data-en="Read less" data-de="Weniger lesen">Weniger lesen</span><span class="bio-icon" aria-hidden="true"></span></summary>
@@ -453,29 +641,23 @@ nav .links .nav-creative-portfolio:focus-visible {
   <div class="work-hero">
     <h2 class="work-title" data-en="Portfolio" data-de="Portfolio">Portfolio</h2>
 
-    <div class="career-paths">
-      <a href="journalism.html" class="career-path">
-        <div class="career-path-number">01</div>
+    <div class="career-paths career-paths-editorial">
+      <a href="journalism.html" class="career-path career-path-editorial">
+        <div class="career-path-photo"><img src="assets/televen-report-suit.webp" alt="Moisés Alejandro Ojeda reporting for Televen" width="1279" height="720" loading="lazy" decoding="async"></div>
         <h3 data-en="Journalism" data-de="Journalismus">Journalismus</h3>
-        <p data-en="Research · Interviews · Television · Radio · Editorial judgement · Cultural analysis" data-de="Recherche · Interviews · Fernsehen · Radio · Redaktionelles Urteil · Kulturanalyse">Recherche · Interviews · Fernsehen · Radio · Redaktionelles Urteil · Kulturanalyse</p>
-        <div class="career-path-period">2002 — 2007</div>
-        <div class="career-path-arrow">→</div>
+        <div class="career-path-footer"><div class="career-path-period">2002 — 2007</div><span class="career-path-arrow" aria-hidden="true">→</span></div>
       </a>
 
-      <a href="creative-director-work.html" class="career-path">
-        <div class="career-path-number">02</div>
-        <h3 data-en="Advertising Creativity & Entrepreneurship" data-de="Werbekreativität & Unternehmertum">Werbekreativität &amp; Unternehmertum</h3>
-        <p data-en="Copywriting · Creative direction · Campaigns · Brand strategy · Business building · Independent ventures" data-de="Copywriting · Creative Direction · Kampagnen · Markenstrategie · Business-Aufbau · Eigene Projekte">Copywriting · Creative Direction · Kampagnen · Markenstrategie · Business-Aufbau · Eigene Projekte</p>
-        <div class="career-path-period">2008 — 2026</div>
-        <div class="career-path-arrow">→</div>
+      <a href="creative-director-work.html" class="career-path career-path-editorial">
+        <div class="career-path-photo"><img src="skullcandy-magazine-mockup.jpg" alt="Magazine mockup of the Skullcandy advertising concept" width="1537" height="1023" loading="lazy" decoding="async"></div>
+        <h3 data-en="Advertising Creativity &amp; Entrepreneurship" data-de="Werbekreativität &amp; Unternehmertum">Werbekreativität &amp; Unternehmertum</h3>
+        <div class="career-path-footer"><div class="career-path-period">2008 — 2026</div><span class="career-path-arrow" aria-hidden="true">→</span></div>
       </a>
 
-      <a href="music.html" class="career-path">
-        <div class="career-path-number">03</div>
-        <h3 data-en="Music & Visual Arts" data-de="Musik & visuelle Kunst">Musik &amp; visuelle Kunst</h3>
-        <p data-en="Songwriting · Music production · Visual identity · Storytelling · Original creative projects" data-de="Songwriting · Musikproduktion · Visuelle Identität · Storytelling · Eigene kreative Projekte">Songwriting · Musikproduktion · Visuelle Identität · Storytelling · Eigene kreative Projekte</p>
-        <div class="career-path-period">2007 — 2026</div>
-        <div class="career-path-arrow">→</div>
+      <a href="music.html" class="career-path career-path-editorial">
+        <div class="career-path-photo"><img src="assets/todos-los-monstruos-band-portrait.webp" alt="Promotional photograph of Todos los Monstruos" width="1800" height="1200" loading="lazy" decoding="async"></div>
+        <h3 data-en="Music &amp; Visual Arts" data-de="Musik &amp; visuelle Kunst">Musik &amp; visuelle Kunst</h3>
+        <div class="career-path-footer"><div class="career-path-period">2007 — 2026</div><span class="career-path-arrow" aria-hidden="true">→</span></div>
       </a>
     </div>
 
